@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORTS COURT MANAGEMENT SYSTEM</title>
+    <style>
+        body{
+            background-color:beige;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        header{
+            background-color: maroon;
+            color:aliceblue;
+            text-align:center;
+            padding:10px
+        }
+        nav{
+            text-align:center;
+            padding:10px;
+
+        }
+        nav a{
+            color:rgb(6, 6, 6);
+            margin: 10px;
+            text-decoration:none;
+        }
+        section{
+            background-color: white;
+            margin:20px;
+            padding:15px;
+            border-radius:5px;
+        }
+        table{
+            border:1px solid black;
+            border-collapse:collapse;
+            width:100%
+        }
+        th,td{
+            border:1px solid black;
+            padding:8px;
+            text-align:center;
+        }
+        footer{
+            background-color:maroon;
+            color:white;
+            text-align:center;
+            padding:10px;
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>SPORTS COURT MANAGEMENT SYSTEM</h1>
+        <p>BOOK AND MANAGE YOUR SPORTS COURTS EASILY</p>
+    </header>
+    <nav>
+        <a href="home.html"><u> HOME </u></a>
+        <a href="court.html"><u>COURTS</u></a>
+    </nav>
+    <section>
+        <center>
+            <h2>AVAILABLE COURTS</h2>
+        </center>
+        <table>
+            <tr>
+                <th>SPORTS</th>
+                <th>COURT NAME</th>
+                <th>STATUS</th>
+            </tr>
+            <tr>
+                <td>BADMINTON</td>
+                <td>SMASH ARENA</td>
+                <td>AVAILABLE</td>
+            </tr>
+            <tr>
+                <td>TENNIS</td>
+                <td>GREEN COURT</td>
+                <td>BOOKED</td>
+            </tr>
+            <tr>
+                <td>BASKETBALL</td>
+                <td>HOOP ZONE</td>
+                <td>AVAILABLE</td>
+            </tr>
+            <tr>
+                <td>FOOTABALL</td>
+                <td>CITY TURF</td>
+                <td>AVAILABLE</td>
+            </tr>
+        </table>
+    </section>
+    <section>
+        <h2><u>BOOK YOUR COURT NOW!!!</u></h2>
+        <form>
+            <label for="Name">NAME:</label>
+            <input type="text"placeholder="Enter your name">
+            <br><br>
+            <label for="sport">CHOOSE SPORT:</label>
+            <select>
+                <option>BADMINTON</option>
+                <option>TENNIS</option>
+                <option>BASKETBALL</option>
+                <option>FOOTBALL</option>
+            </select>
+            <br><br>
+            <label for="DATE">DATE:</label>
+            <input type="date">
+            <br><br>
+            <label for="Time">TIME:</label>
+            <input type="time">
+            <br><br>
+            <input type="submit" name="submit" value="Book now" style="background-color:brown; color:azure; padding:5px 10px;">
+            <br><br>
+        
+
+        </form>
+    </section>
+    <footer>
+        <p>&copy;2025 Sports Court Management System<br>Email:sportscourt@gmail.com<br>Contact us:+91 78921635252</p>                                  
+    </footer>
+</body>
+</html>
